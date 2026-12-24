@@ -40,6 +40,9 @@
     "jest": "^30.2.0"
   },
   "resolutions": {
-    "undici": "^6.29.1"
+    "undici": "^6.29.1",
+    "**/@jest/reporters/glob": "^15.0.10",
+    "**/jest-config/glob": "^15.0.10",
+    "**/jest-runtime/glob": "^15.0.10"
   }
 }
